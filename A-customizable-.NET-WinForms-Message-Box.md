@@ -7,7 +7,7 @@ button combinations (like OK-Cancel, Yes-No, and a few more). I needed a message
 box with customizable button captions (like Install-Don't Install or Send Error 
 Report-Don't Send). Also, it would be nice to have a "Don't show this message 
 again" checkbox. So I developed a message box Form (derived from <code>Form</code>) 
-which would allow me all that and I thought I'd share it.
+which would allow me all that and I thought I'd share it. This message box Form was used in the development of <a href="http://www.stresstimulus.com">StresStimulus</a>, a performance testing tool.
 <h2>Features</h2>
 <ul>
 	<li>1-3 buttons with custom captions.</li>
