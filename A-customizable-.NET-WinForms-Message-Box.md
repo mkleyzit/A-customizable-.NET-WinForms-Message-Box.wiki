@@ -114,5 +114,5 @@ accommodate your code.<br><br>
 This class inherits the <code>Form</code> class so it is customizable. For 
 instance, you can easily set the <code>MsgBox.Icon</code> property to add an 
 icon in the title bar.<br><br>
-Here is a screenshot of a sample message box:
-
+Here is a screenshot of a sample message box:<br><br>
+<img src="http://www.stresstimulus.com/image/CustomMessageBox.png">
